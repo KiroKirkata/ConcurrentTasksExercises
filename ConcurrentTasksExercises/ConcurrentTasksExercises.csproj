@@ -5,7 +5,7 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>disable</Nullable>
-    <StartupObject>Exercise14.Program</StartupObject>
+    <StartupObject>Exercise15.Program</StartupObject>
   </PropertyGroup>
 
 </Project>
